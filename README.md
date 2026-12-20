@@ -7,11 +7,11 @@
 
 <div align="center">
 
-## Road Pal 2 is out
+## The new Road Pal is out
 
 **Your car's best friend.** Your cars, their paperwork and their costs in one place. Works offline, no account, no ads.
 
-### [Download Road Pal 2 (Android APK)](https://github.com/venci0003/Road-Pal/releases/latest)
+### [Download Road Pal (Android APK)](https://github.com/venci0003/Road-Pal/releases/latest)
 
 <img src="docs/screenshots/1-intro.png" width="200"/> <img src="docs/screenshots/2-garage.png" width="200"/> <img src="docs/screenshots/3-deadlines.png" width="200"/>
 <br>
@@ -29,11 +29,11 @@
 - **Backup and restore** of all your data.
 - **English and Bulgarian**, light and dark theme.
 
-Road Pal 2 installs next to the old version and does not replace it. Android will ask you to allow installing from this source. Road Pal 2 is proprietary software and is distributed as a release only; the source code in this repository is the old version 1.
+The new Road Pal installs next to the legacy version and does not replace it. Android will ask you to allow installing from this source. It is proprietary software and is distributed as a release only; the source code in this repository is the legacy version.
 
 ---
 
-### Road Pal 1 (the source in this repository)
+### Road Pal Legacy (the source in this repository)
 
 <div align="center">
 Road Pal is a .NET MAUI mobile app for managing personal cars. It
