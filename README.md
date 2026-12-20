@@ -9,7 +9,7 @@
 
 ## The new Road Pal is out
 
-**Your car's best friend.** Your cars, their paperwork and their costs in one place. Works offline, no account, no ads.
+**Your car's best friend.** Your cars, their paperwork and their costs in one place. No account, no ads.
 
 ### [Download Road Pal (Android APK)](https://github.com/venci0003/Road-Pal/releases/latest)
 
